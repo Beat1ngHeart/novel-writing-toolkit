@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:fanqienovel.com)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "WebFetch(domain:www.qimai.cn)",
+      "WebFetch(domain:www.chandashi.com)"
+    ]
+  }
+}

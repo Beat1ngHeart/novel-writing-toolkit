@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+.swift-module-cache/
+*.swp
+*.tmp
+
+# Rendered preview images (large, can regenerate)
+rendered_*/
+render_check*/
+lo_png/
+ql_previews*/
+
+# Word临时文件
+~$*.docx
