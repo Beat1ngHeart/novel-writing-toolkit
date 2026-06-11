@@ -6,5 +6,6 @@
 !.claude/commands/
 !.claude/commands/*.md
 
-# Keep .gitignore itself
+# Keep these files
 !.gitignore
+!README.md
