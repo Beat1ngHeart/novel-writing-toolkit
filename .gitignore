@@ -1,15 +1,10 @@
-.DS_Store
-__pycache__/
-*.pyc
-.swift-module-cache/
-*.swp
-*.tmp
+# Ignore everything
+*
 
-# Rendered preview images (large, can regenerate)
-rendered_*/
-render_check*/
-lo_png/
-ql_previews*/
+# Except .claude/commands/ skill files
+!.claude/
+!.claude/commands/
+!.claude/commands/*.md
 
-# Word临时文件
-~$*.docx
+# Keep .gitignore itself
+!.gitignore
